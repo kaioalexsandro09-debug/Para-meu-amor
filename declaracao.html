@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O que eu queria te dizer 💜</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;color:white;
+  font-family:Arial,sans-serif;
+  background:linear-gradient(180deg,#c7a0ff 0%,#7541a5 30%,#21122b 62%,#050407 100%);
+  overflow-x:hidden;
+}
+main{position:relative;z-index:2;width:min(90%,650px);margin:auto;padding:45px 0 90px}
+header{text-align:center;margin-bottom:28px}
+h1{font-size:clamp(28px,7vw,40px);text-shadow:0 2px 15px #4b176e}
+.subtitle{color:#f0dfff}
+.music,.letter{
+  padding:23px 20px;margin:22px 0;border-radius:22px;
+  background:#ffffff17;border:1px solid #ffffff40;
+  backdrop-filter:blur(8px);box-shadow:0 8px 30px #16082155;
+}
+.music{text-align:center}
+.music h2{margin-top:0}
+iframe{width:100%;height:180px;border:0;border-radius:14px}
+.music a{
+  display:inline-block;margin-top:14px;color:#f1dfff;
+  text-decoration:underline;
+}
+.letter{font-size:17px;line-height:1.85;white-space:normal}
+.letter p{margin:0 0 17px}
+.final{
+  margin-top:30px;padding:22px 12px;text-align:center;
+  font-size:20px;font-weight:bold;line-height:1.6;
+  color:#f0d5ff;text-shadow:0 0 15px #c28aff;
+}
+.signature{text-align:center;color:#e7caff;margin-top:25px}
+.fall{
+  position:fixed;top:-40px;z-index:1;pointer-events:none;
+  animation:fall linear forwards;opacity:.85;
+}
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Uma coisa que vem do coração 💜</h1>
+    <p class="subtitle">Leia com calma. Cada palavra foi pensada com carinho. 🌹</p>
+  </header>
+
+  <section class="music">
+    <h2>Uma música para acompanhar... 🎧</h2>
+    <p>Antes de começar a ler, aperte o play. 💜</p>
+
+    <!-- Troque VIDEO_ID_AQUI pelo ID do vídeo oficial de Harvey, da Her's. -->
+    <iframe
+      src="https://www.youtube.com/embed/VIDEO_ID_AQUI"
+      title="Harvey - Her's"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <a href="https://music.youtube.com/search?q=Harvey%20Her%27s" target="_blank" rel="noopener">
+      Abrir Harvey no YouTube Music
+    </a>
+  </section>
+
+  <section class="letter">
+    <p>Eu nem sei exatamente por onde começar, mas queria que vc soubesse o quanto foi especial ter vc na minha vida.</p>
+
+    <p>Independentemente de tudo que aconteceu entre nós, eu sou muito grato por cada momento, cada conversa, cada risada e por todas as lembranças que construímos. São coisas que eu vou guardar com muito carinho.</p>
+
+    <p>Eu sei que nem tudo aconteceu como a gente imaginava, e talvez algumas coisas ainda sejam difíceis de entender. Mas isso não muda o carinho que tenho por vc, muito menos a importância que vc teve e ainda tem na minha história.</p>
+
+    <p>Eu te amo, e não queria deixar passar a oportunidade de dizer isso. Não escrevo essas palavras esperando que vc se sinta obrigada a nada. Só queria ser sincero sobre o que sinto e sobre o quanto sou grato por ter conhecido alguém como vc.</p>
+
+    <p>Sei que o futuro ninguém pode prever, mas ainda guardo esperança de que um dia as coisas possam acontecer da maneira que a gente deseja. Enquanto isso, quero que vc fique bem e que nunca duvide do quanto é especial.</p>
+
+    <div class="final">
+      Eu irei te esperar o tempo q for para nós dois finalmente se assumir pro mundo td
+    </div>
+
+    <div class="signature">Com carinho, de alguém que nunca deixou de se importar. 💜🌹</div>
+  </section>
+</main>
+
+<script>
+function rain(){
+  const item=document.createElement("span");
+  item.className="fall";
+  item.textContent=Math.random()>.5?"💜":"🌹";
+  item.style.left=Math.random()*100+"vw";
+  item.style.fontSize=(16+Math.random()*17)+"px";
+  const duration=5+Math.random()*5;
+  item.style.animationDuration=duration+"s";
+  document.body.appendChild(item);
+  setTimeout(()=>item.remove(),duration*1000);
+}
+setInterval(rain,420);
+</script>
+</body>
+</html>
